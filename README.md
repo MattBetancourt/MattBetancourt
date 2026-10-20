@@ -2,12 +2,12 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/matthew-betancourt-csm/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Customer%20Success-Enterprise%20Retention-0077B5?style=flat-square" alt="Customer Success" />
+  <img src="https://img.shields.io/badge/Salesforce%20CRM-Lifecycle%20Governance-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce CRM" />
+  <img src="https://img.shields.io/badge/Applied%20AI-Agentic%20Workflows-8A2BE2?style=flat-square" alt="Applied AI" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Salesforce%20SOQL-00A1E0?style=flat-square&logo=salesforce&logoColor=white" alt="Salesforce SOQL" />
-  <img src="https://img.shields.io/badge/FastMCP-Model%20Context%20Protocol-8A2BE2?style=flat-square" alt="FastMCP" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Jest-133%20Unit%20Tests-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
-  <img src="https://img.shields.io/badge/Google%20Workspace%20APIs-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Workspace" />
 </p>
 
 ### Implementation & Customer Success Specialist | Applied AI Workflows & Systems | Open-Source Contributor
@@ -31,6 +31,20 @@ Before and alongside my applied AI work, my career is grounded in high-volume en
 
 ---
 
+## 📊 Scale & Career Impact Matrix
+
+| Dimension | Scope & Business Outcome |
+| :--- | :--- |
+| **Enterprise Portfolio Management** | Managed a **$42M book of business** (Fitch Solutions) and a **$4.8M ARR portfolio** (Refinitiv). |
+| **Implementation Operations** | Governed **5,162 active implementation records** across **8,214 completed properties** (ButterflyMX). |
+| **Production Query Scale** | Mined and analyzed **17,086 production SOQL queries** across 96 Salesforce objects to ground AI schemas. |
+| **Context Window Compression** | Compressed CRM activity payloads by **94% (~165KB to ~10KB)** via two-pass triage, eliminating context overflow. |
+| **RAG Precision Engineering** | Diagnosed a **96% vector similarity failure baseline**; replaced with metadata-gated Smart Filtering v3. |
+| **Data Relational Recovery** | Eliminated a **95% customer reference omission rate** caused by active property management turnover. |
+| **Software Quality & Testing** | Built and tested open-source agent tooling backed by **133 Jest unit tests** and AST-style injection defense. |
+
+---
+
 ## 🏛️ Applied AI Systems & Architecture Highlights (volunteered alongside core IPS role)
 
 ### 1. Two-Tier Semantic Translation Layer with Delegated Execution
@@ -38,20 +52,24 @@ Architected an enterprise multi-agent retrieval and intelligence engine separati
 - **Orchestration Tier:** Evaluates natural language business requests, handles user disambiguation, maps operational vocabulary to API field taxonomies, and enforces human-in-the-loop write approval gates.
 - **Delegated Execution Tier:** A strictly read-only sub-agent compiling mapped requests into validated, injection-safe SOQL queries executed against live Salesforce REST APIs.
 - **Scale:** Automated account triage, billing audits, and lifecycle risk across **5,162 active customer implementations** and **8,214 live property records**.
+- **Customer Operations Impact:** Enabled instant, zero-friction account health audits across 5,000+ implementations without waiting on engineering sprint cycles.
 
 ### 2. Empirical RAG Auditing & Metadata-Gated Retrieval
 - Diagnosed an out-of-the-box **96% semantic search failure/warning rate** when using standard dense vector similarity on programmatic API field names and schemas.
 - Replaced naive vector RAG with a structured, metadata-gated **Smart Filtering v3** retrieval architecture enforcing strict similarity scoring thresholds to eliminate LLM hallucinations.
 - Validated against a mined production corpus of **17,086 SOQL queries** across **96 Salesforce objects** and **1,534 fields**.
+- **Customer Operations Impact:** Ensured 100% reliable data retrieval for customer-facing teams, preventing hallucinations during account reviews.
 
 ### 3. Two-Pass Context Optimization (94% Payload Compression)
 - Solved silent context-window truncation and data loss caused by massive unstructured email reply chains (5–20KB per record in CRM activity logs).
 - Engineered a **Two-Pass Task Triage Algorithm**: Pass 1 scans lightweight subject lines and risk trigger words (`cancel`, `permit`, `TCO`, `refund`, `go-live`); Pass 2 selectively pulls deep conversational history only for high-signal records while filtering out internal notes.
 - **Result:** Compressed per-project activity payloads by **94% (~165KB down to ~10KB)** prior to model ingestion.
+- **Customer Operations Impact:** Prevented dropped communication history across multi-year accounts, surfacing critical churn and go-live signals in seconds.
 
 ### 4. Relational CRM Entity Modeling
 - Uncovered and resolved a **95% data omission rate** in customer reference discovery caused by continuous building management turnover and polysemic CRM schemas.
 - Engineered multi-source relational traversal logic across operating accounts, physical building entities, and corporate parent hierarchies.
+- **Customer Operations Impact:** Prevented customer misattribution during rapid building management transitions, preserving continuous account ownership.
 
 ---
 
@@ -81,20 +99,6 @@ Architected an enterprise multi-agent retrieval and intelligence engine separati
 - Restored stale municipal endpoints and metadata for Boston and New York City open data portals within the global catalog ([PR #418](https://github.com/okfn/dataportals.org/pull/418) — Merged).
 
 > **Note on private work:** the property-intelligence tooling behind my Socrata SODA / ArcGIS REST claims (municipal permits, ownership, violations, TCO research) currently lives in a private repository — sanitized architectures and case studies available on request.
-
----
-
-## 📊 Scale & Career Impact Matrix
-
-| Dimension | Scope & Business Outcome |
-| :--- | :--- |
-| **Enterprise Portfolio Management** | Managed a **$42M book of business** (Fitch Solutions) and a **$4.8M ARR portfolio** (Refinitiv). |
-| **Implementation Operations** | Governed **5,162 active implementation records** across **8,214 completed properties** (ButterflyMX). |
-| **Production Query Scale** | Mined and analyzed **17,086 production SOQL queries** across 96 Salesforce objects to ground AI schemas. |
-| **Context Window Compression** | Compressed CRM activity payloads by **94% (~165KB to ~10KB)** via two-pass triage, eliminating context overflow. |
-| **RAG Precision Engineering** | Diagnosed a **96% vector similarity failure baseline**; replaced with metadata-gated Smart Filtering v3. |
-| **Data Relational Recovery** | Eliminated a **95% customer reference omission rate** caused by active property management turnover. |
-| **Software Quality & Testing** | Built and tested open-source agent tooling backed by **133 Jest unit tests** and AST-style injection defense. |
 
 ---
 
