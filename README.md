@@ -7,7 +7,6 @@
   <img src="https://img.shields.io/badge/Applied%20AI-Agentic%20Workflows-8A2BE2?style=flat-square" alt="Applied AI" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Jest-133%20Unit%20Tests-C21325?style=flat-square&logo=jest&logoColor=white" alt="Jest" />
 </p>
 
 ### Implementation & Customer Success Specialist | Applied AI Workflows & Systems | Open-Source Author & Contributor
@@ -41,7 +40,7 @@ Before and alongside my applied AI work, my career is grounded in high-volume en
 | **Context Window Compression** | Compressed CRM activity payloads by **94% (~165KB to ~10KB)** via two-pass triage, eliminating context overflow. |
 | **RAG Precision Engineering** | Diagnosed a **96% vector similarity failure baseline**; replaced with metadata-gated Smart Filtering v3. |
 | **Data Relational Recovery** | Eliminated a **95% customer reference omission rate** caused by active property management turnover. |
-| **Open-Source Document Extraction** | Authored [**PDFtoMD v0.3.51**](https://github.com/MattBetancourt/PDFtoMD) — scored **0.902 overall** on the 200-document OpenDataLoader benchmark without ML layout models. |
+| **Open-Source Document Extraction** | Authored [**pypdftomd**](https://github.com/MattBetancourt/pypdftomd) ([PyPI](https://pypi.org/project/pypdftomd/)) — scored **0.902 overall** on the 200-document OpenDataLoader benchmark without ML layout models. |
 | **Software Quality & Testing** | Built and tested open-source agent tooling backed by **133 Jest unit tests** and AST-style injection defense. |
 
 ---
@@ -76,12 +75,12 @@ Architected an enterprise multi-agent retrieval and intelligence engine separati
 
 ## 🛠️ Open-Source Engineering
 
-### [PDFtoMD](https://github.com/MattBetancourt/PDFtoMD) — Creator & Maintainer ([v0.3.51](https://github.com/MattBetancourt/PDFtoMD/releases/tag/v0.3.51))
-*Local-first Python library and CLI for converting PDFs into layout-aware Markdown for RAG ingestion and privacy-sensitive document pipelines.*
+### [pypdftomd](https://github.com/MattBetancourt/pypdftomd) — Creator & Maintainer ([v0.4.1](https://github.com/MattBetancourt/pypdftomd/releases/tag/v0.4.1) · [PyPI](https://pypi.org/project/pypdftomd/) · [Benchmarks](https://github.com/MattBetancourt/pypdftomd-bench))
+*Local-first Python library, CLI, and Agent Skill for converting PDFs into layout-aware Markdown for RAG ingestion and privacy-sensitive document pipelines.*
 
 - **Deterministic Layout Reconstruction:** Reconstructs multi-column reading order, headings, lists, tables, and native HTTP(S) links directly from PyMuPDF geometry without external APIs, GPUs, or neural layout models.
-- **Benchmark Quality:** Scores **0.902 overall** on the full 200-document OpenDataLoader benchmark, leading evaluated peers on text sequence fidelity (**NID 0.926 / NID-S 0.928**) and heading grouping (**MHS 0.850 / MHS-S 0.913**), with documented table-structure trade-offs against ML table models.
-- **Production Packaging & Operations:** Supports raster and dense vector figure export (`--images-output`), optional local OCR (Tesseract / RapidOCR), explicit failure signaling (`<!-- extraction-warning: ... -->`), and opt-in caching; verified on Ubuntu and Windows CI with `SHA256SUMS`-verified GitHub Release wheels (`AGPL-3.0-or-later`).
+- **Reproducible Benchmark Quality:** Scores **0.902 overall** on the full 200-document OpenDataLoader benchmark ([`pypdftomd-bench`](https://github.com/MattBetancourt/pypdftomd-bench)), leading evaluated peers on text sequence fidelity (**NID 0.926 / NID-S 0.928**) and heading grouping (**MHS 0.850 / MHS-S 0.913**), with documented table-structure trade-offs against ML table models.
+- **Production Packaging & Operations:** Published on [PyPI](https://pypi.org/project/pypdftomd/) via OIDC Trusted Publishing (`pip install pypdftomd` / `uvx pypdftomd`) with a companion `gh skill` Agent Skill; supports raster and dense vector figure export (`--images-output`), structured table export (`--tables-output`), optional local OCR (Tesseract / RapidOCR), explicit failure signaling (`<!-- extraction-warning: ... -->`), and opt-in caching; verified on Ubuntu and Windows CI (`AGPL-3.0-or-later`).
 
 ### [Credal Actions SDK](https://github.com/Credal-ai/actions-sdk) — Contributor
 *Enterprise TypeScript framework for LLM tool calling, secure data connectors, and agentic workflows.*
