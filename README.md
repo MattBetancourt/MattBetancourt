@@ -47,7 +47,8 @@ Before ButterflyMX, I spent over a decade leading customer onboarding, executive
   - When batch review creation fails due to line validation mismatches, surviving comments are grouped into a single consolidated fallback review instead of posting N separate comments.
 
 ### [DataPortals.org](https://github.com/okfn/dataportals.org) — Contributor
-- Restored stale municipal endpoints and metadata for Boston and New York City open data portals within the global catalog ([PR #418](https://github.com/okfn/dataportals.org/pull/418) — Merged).
+- **Socrata Catalog Sweep ([PR #455](https://github.com/okfn/dataportals.org/pull/455) — Merged):** Audited and verified Socrata open-data entries across the global catalog — added 36 live US state, county, and city portals, enriched 19 existing rows with verified SODA API endpoints (2 → 61), repointed 7 dead URLs, and corrected 13 platform migrations (`frictionless validate` passing).
+- **NYC & Boston Portal Fixes ([PR #418](https://github.com/okfn/dataportals.org/pull/418) — Merged):** Restored stale municipal endpoints and platform metadata for New York City and Boston open data portals.
 
 ## Applied AI Systems (ButterflyMX)
 
