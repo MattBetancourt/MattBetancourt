@@ -19,24 +19,24 @@ Before ButterflyMX, I spent over a decade leading customer onboarding, executive
 
 ## Open-Source Engineering
 
-### [pypdftomd](https://github.com/MattBetancourt/pypdftomd) — Creator & Maintainer ([v0.4.1](https://github.com/MattBetancourt/pypdftomd/releases/tag/v0.4.1) · [PyPI](https://pypi.org/project/pypdftomd/) · [Benchmarks](https://github.com/MattBetancourt/pypdftomd-bench))
+### [pypdftomd](https://github.com/MattBetancourt/pypdftomd) — Creator & Maintainer ([Latest Release](https://github.com/MattBetancourt/pypdftomd/releases/latest) · [PyPI](https://pypi.org/project/pypdftomd/) · [Benchmarks](https://github.com/MattBetancourt/pypdftomd-bench))
 *Local-first Python library, CLI, and Agent Skill for converting PDFs into layout-aware Markdown for RAG ingestion and privacy-sensitive document pipelines.*
 
-- **Deterministic Layout Reconstruction:** Reconstructs multi-column reading order, headings, lists, tables, and native HTTP(S) links directly from PyMuPDF geometry without external APIs, GPUs, or neural layout models.
+- **Deterministic Layout Reconstruction:** Reconstructs multi-column reading order, headings, lists, tables, and native HTTP(S) links directly from PyMuPDF geometry with repeating running header/footer suppression — zero external APIs, GPUs, or neural layout models.
 - **Reproducible Benchmark Quality:** Scores **0.902 overall** on the full 200-document OpenDataLoader benchmark ([`pypdftomd-bench`](https://github.com/MattBetancourt/pypdftomd-bench)), leading evaluated peers on text sequence fidelity (**NID 0.926 / NID-S 0.928**) and heading grouping (**MHS 0.850 / MHS-S 0.913**), with documented table-structure trade-offs against ML table models.
-- **Production Packaging & Operations:** Published on [PyPI](https://pypi.org/project/pypdftomd/) via OIDC Trusted Publishing (`pip install pypdftomd` / `uvx pypdftomd`) with a companion `gh skill` Agent Skill; supports raster and dense vector figure export (`--images-output`), structured table export (`--tables-output`), optional local OCR (Tesseract / RapidOCR), explicit failure signaling (`<!-- extraction-warning: ... -->`), and opt-in caching; verified on Ubuntu and Windows CI (`AGPL-3.0-or-later`).
+- **Production Packaging & Operations:** Minimal two-dependency base install (`PyMuPDF` + `Pillow`), published on [PyPI](https://pypi.org/project/pypdftomd/) via OIDC Trusted Publishing (`pip install pypdftomd` / `uvx pypdftomd`) with a companion `gh skill` Agent Skill; supports raster and dense vector figure export (`--images-output`), structured table export (`--tables-output`), optional local OCR (direct Tesseract subprocess / RapidOCR), explicit failure and `unaligned_table` signaling (`<!-- extraction-warning: ... -->`), and opt-in caching; verified on Ubuntu and Windows CI (`AGPL-3.0-or-later`).
 
 ### [Credal Actions SDK](https://github.com/Credal-ai/actions-sdk) — Contributor
 *Enterprise TypeScript framework for LLM tool calling, secure data connectors, and agentic workflows.*
 
-- **[`getSpreadsheetMetadata`](https://github.com/Credal-ai/actions-sdk/pull/534) ([PR #534](https://github.com/Credal-ai/actions-sdk/pull/534) — Merged)**
+- **`getSpreadsheetMetadata` ([PR #534](https://github.com/Credal-ai/actions-sdk/pull/534) — Merged)**
   - Designed metadata extraction using field masks to minimize memory footprints and reduce API token overhead.
   - Built a fallback-driven XLSX download pipeline to bypass native Google Sheets API timeout limits on large workbooks.
-- **[`salesforce/getCleanActivityRecords`](https://github.com/Credal-ai/actions-sdk/pull/559) ([PR #559](https://github.com/Credal-ai/actions-sdk/pull/559) — Open PR)**
+- **`salesforce/getCleanActivityRecords` ([PR #559](https://github.com/Credal-ai/actions-sdk/pull/559) — Open PR)**
   - Built an end-to-end data normalization and security pipeline for AI agents to ingest Salesforce email communication histories.
   - Implemented lexical SOQL injection guards (balanced-parenthesis, comment-sequence, and ID/field validation), regex-based HTML/quote-chain stripping, and deterministic thread deduplication.
   - Wrote a **55 Jest unit test suite** validating edge cases, malformed payloads, and injection defense.
-- **[`readCommentsOnDoc`](https://github.com/Credal-ai/actions-sdk/pull/572) ([PR #572](https://github.com/Credal-ai/actions-sdk/pull/572) — Open PR)**
+- **`readCommentsOnDoc` ([PR #572](https://github.com/Credal-ai/actions-sdk/pull/572) — Open PR)**
   - Built Google Docs comment and anchor text extraction with deterministic `O(n)` merging of Google Drive API metadata and raw OpenXML (OOXML) structures.
   - Implemented decompression stream security guards to protect against zip-bomb vulnerabilities.
   - Code lives in [my working fork](https://github.com/MattBetancourt/credal-doc-and-comments/blob/main/src/actions/providers/google-oauth/readCommentsOnDoc.ts).
@@ -57,6 +57,15 @@ Architected a multi-agent retrieval and intelligence engine separating nondeterm
 - **Orchestration Tier:** Evaluates natural language business requests, handles user disambiguation, maps operational vocabulary to API field taxonomies, and enforces human-in-the-loop write approval gates.
 - **Delegated Execution Tier:** Strictly read-only sub-agent compiling mapped requests into validated, injection-safe SOQL queries executed against live Salesforce REST APIs.
 - Automated account triage, billing audits, and lifecycle risk across **5,162 active customer implementations** and **8,214 live property records**, letting operations run account health audits directly without waiting on engineering sprint cycles.
+
+```mermaid
+flowchart LR
+    U["Ops / CS Request"] --> O["Orchestration Tier<br/>Disambiguation & Taxonomy Mapping"]
+    O -->|"Read Query"| E["Delegated Execution Tier<br/>Read-Only SOQL Compiler"]
+    E -->|"Validated SOQL"| SF["Salesforce REST API"]
+    O -->|"Write Action"| G["Human-in-the-Loop<br/>Approval Gate"]
+    G -->|"Approved"| SF
+```
 
 ### 2. Empirical RAG Auditing & Metadata-Gated Retrieval
 - Diagnosed an out-of-the-box **96% semantic search failure/warning rate** when using standard dense vector similarity on programmatic API field names and schemas.
