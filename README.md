@@ -11,8 +11,8 @@
 
   <!-- Swinging Lanyard ID Badge & Tech Stack Orbit -->
   <p align="center">
-    <img src="lanyard.svg?v=1" width="41%" alt="Matthew Betancourt Digital ID Badge">
-    <img src="stack.svg?v=1" width="57%" alt="Matthew Betancourt Tech Stack Orbit and Core Capabilities">
+    <img src="lanyard.svg?v=1" width="40%" alt="Matthew Betancourt Digital ID Badge">
+    <img src="stack.svg?v=2" width="59%" alt="Matthew Betancourt Tech Stack Orbit and Core Capabilities">
   </p>
 
 </div>
