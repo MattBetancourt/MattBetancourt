@@ -58,14 +58,11 @@ Architected a multi-agent retrieval and intelligence engine separating nondeterm
 - **Delegated Execution Tier:** Strictly read-only sub-agent compiling mapped requests into validated, injection-safe SOQL queries executed against live Salesforce REST APIs.
 - Automated account triage, billing audits, and lifecycle risk across **5,162 active customer implementations** and **8,214 live property records**, letting operations run account health audits directly without waiting on engineering sprint cycles.
 
-```mermaid
-flowchart LR
-    U["Ops / CS Request"] --> O["Orchestration Tier<br/>Disambiguation & Taxonomy Mapping"]
-    O -->|"Read Query"| E["Delegated Execution Tier<br/>Read-Only SOQL Compiler"]
-    E -->|"Validated SOQL"| SF["Salesforce REST API"]
-    O -->|"Write Action"| G["Human-in-the-Loop<br/>Approval Gate"]
-    G -->|"Approved"| SF
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/two-tier-architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/two-tier-architecture-light.svg">
+  <img alt="Two-Tier Semantic Translation Layer with Delegated Execution architecture diagram" src="./assets/two-tier-architecture-light.svg">
+</picture>
 
 ### 2. Empirical RAG Auditing & Metadata-Gated Retrieval
 - Diagnosed an out-of-the-box **96% semantic search failure/warning rate** when using standard dense vector similarity on programmatic API field names and schemas.
