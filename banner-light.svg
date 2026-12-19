@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="100%" role="img" aria-label="Matthew Betancourt — Implementation and Customer Success Specialist, Applied AI Workflows and Open-Source Author">
+  <defs>
+    <linearGradient id="bl-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+
+    <pattern id="bl-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(15,23,42,0.05)" stroke-width="1" />
+    </pattern>
+
+    <linearGradient id="bl-name-shimmer" x1="0%" y1="0%" x2="200%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="33%" stop-color="#7c3aed" />
+      <stop offset="66%" stop-color="#db2777" />
+      <stop offset="100%" stop-color="#0284c7" />
+      <animate attributeName="x1" values="-100%;0%;-100%" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="x2" values="100%;200%;100%" dur="6s" repeatCount="indefinite" />
+    </linearGradient>
+
+    <linearGradient id="bl-scan-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="bl-orb-blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="52" />
+    </filter>
+
+    <clipPath id="bl-outer-clip">
+      <rect x="1" y="1" width="1198" height="478" rx="18" />
+    </clipPath>
+
+    <clipPath id="bl-code-clip-1"><rect class="bl-reveal-1" x="692" y="129" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-2"><rect class="bl-reveal-2" x="692" y="152" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-3"><rect class="bl-reveal-3" x="692" y="175" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-4"><rect class="bl-reveal-4" x="692" y="198" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-5"><rect class="bl-reveal-5" x="692" y="221" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-6"><rect class="bl-reveal-6" x="692" y="244" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-7"><rect class="bl-reveal-7" x="692" y="267" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-8"><rect class="bl-reveal-8" x="692" y="290" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-9"><rect class="bl-reveal-9" x="692" y="313" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-10"><rect class="bl-reveal-10" x="692" y="336" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-11"><rect class="bl-reveal-11" x="692" y="359" width="445" height="28" /></clipPath>
+    <clipPath id="bl-code-clip-12"><rect class="bl-reveal-12" x="692" y="382" width="445" height="28" /></clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .bl-orb1 { animation: bl-breathe 7s ease-in-out infinite; }
+    .bl-orb2 { animation: bl-breathe 9s ease-in-out infinite reverse; }
+    .bl-pulse-ring { transform-origin: 907px 34px; animation: bl-pulseRing 2.2s ease-out infinite; }
+    .bl-cursor { animation: bl-blink 1.05s steps(1, end) infinite; }
+    .bl-scan { animation: bl-scanSweep 4.5s linear infinite; }
+    .bl-role-1 { opacity: 1; animation: bl-cycle1 9s ease-in-out infinite; }
+    .bl-role-2 { opacity: 0; animation: bl-cycle2 9s ease-in-out infinite; }
+    .bl-role-3 { opacity: 0; animation: bl-cycle3 9s ease-in-out infinite; }
+      .bl-reveal-1 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.15s both; }
+      .bl-reveal-2 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.31s both; }
+      .bl-reveal-3 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.47s both; }
+      .bl-reveal-4 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.63s both; }
+      .bl-reveal-5 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.79s both; }
+      .bl-reveal-6 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 0.95s both; }
+      .bl-reveal-7 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.11s both; }
+      .bl-reveal-8 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.27s both; }
+      .bl-reveal-9 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.43s both; }
+      .bl-reveal-10 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.59s both; }
+      .bl-reveal-11 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.75s both; }
+      .bl-reveal-12 { animation: bl-typeReveal 0.45s cubic-bezier(0.22,1,0.36,1) 1.91s both; }
+
+    @keyframes bl-breathe {
+      0%, 100% { opacity: 0.12; transform: scale(1); }
+      50% { opacity: 0.22; transform: scale(1.06); }
+    }
+    @keyframes bl-pulseRing {
+      0% { transform: scale(1); opacity: 0.75; }
+      100% { transform: scale(2.4); opacity: 0; }
+    }
+    @keyframes bl-blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes bl-scanSweep {
+      0% { transform: translateY(-48px); }
+      100% { transform: translateY(510px); }
+    }
+    @keyframes bl-typeReveal {
+      from { width: 0px; }
+      to { width: 445px; }
+    }
+    @keyframes bl-cycle1 {
+      0%, 28% { opacity: 1; transform: translateY(0px); }
+      33%, 95% { opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 1; transform: translateY(0px); }
+    }
+    @keyframes bl-cycle2 {
+      0%, 30% { opacity: 0; transform: translateY(6px); }
+      35%, 61% { opacity: 1; transform: translateY(0px); }
+      66%, 100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes bl-cycle3 {
+      0%, 63% { opacity: 0; transform: translateY(6px); }
+      68%, 94% { opacity: 1; transform: translateY(0px); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bl-orb1, .bl-orb2, .bl-pulse-ring, .bl-cursor, .bl-scan,
+      .bl-role-1, .bl-role-2, .bl-role-3,
+      .bl-reveal-1, .bl-reveal-2, .bl-reveal-3, .bl-reveal-4,
+      .bl-reveal-5, .bl-reveal-6, .bl-reveal-7, .bl-reveal-8,
+      .bl-reveal-9, .bl-reveal-10, .bl-reveal-11, .bl-reveal-12 {
+        animation: none !important;
+      }
+      .bl-role-1 { opacity: 1 !important; }
+      .bl-role-2, .bl-role-3 { opacity: 0 !important; }
+      .bl-scan { opacity: 0 !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#bl-outer-clip)">
+    <!-- Background & Grid -->
+    <rect x="0" y="0" width="1200" height="480" fill="url(#bl-bg-grad)" />
+    <rect x="0" y="0" width="1200" height="480" fill="url(#bl-grid)" />
+
+    <!-- Ambient Orbs -->
+    <circle class="bl-orb1" cx="190" cy="120" r="190" fill="#38bdf8" opacity="0.12" filter="url(#bl-orb-blur)" />
+    <circle class="bl-orb2" cx="1010" cy="370" r="210" fill="#a855f7" opacity="0.12" filter="url(#bl-orb-blur)" />
+
+    <!-- Top Chrome Bar -->
+    <circle cx="42" cy="34" r="6" fill="#ef4444" />
+    <circle cx="62" cy="34" r="6" fill="#f59e0b" />
+    <circle cx="82" cy="34" r="6" fill="#10b981" />
+    <text x="104" y="38" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5" fill="#64748b">~/mattbetancourt/profile.py</text>
+
+    <!-- Status Pill -->
+    <rect x="890" y="20" width="262" height="28" rx="14" fill="rgba(16,185,129,0.10)" stroke="rgba(5,150,105,0.35)" stroke-width="1" />
+    <circle class="bl-pulse-ring" cx="907" cy="34" r="4.5" fill="#10b981" opacity="0.6" />
+    <circle cx="907" cy="34" r="4.5" fill="#10b981" />
+    <text x="922" y="38.5" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" font-weight="600" letter-spacing="0.6" fill="#047857">OPEN TO CS &amp; APPLIED AI ROLES</text>
+
+    <!-- Left Column: Identity -->
+    <text x="50" y="122" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="14.5" font-weight="600" fill="#0284c7">$ whoami --verbose</text>
+
+    <text x="48" y="182" font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="50" font-weight="800" letter-spacing="-1" fill="url(#bl-name-shimmer)">Matthew Betancourt</text>
+
+    <!-- Cycling Role Headlines -->
+    <g font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="21" font-weight="600" fill="#0f172a">
+      <text class="bl-role-1" x="50" y="226">Implementation &amp; Customer Success Specialist</text>
+      <text class="bl-role-2" x="50" y="226">Applied AI Workflows &amp; Agentic Systems</text>
+      <text class="bl-role-3" x="50" y="226">Open-Source Author · pypdftomd (PyPI)</text>
+    </g>
+
+    <!-- Value Prop -->
+    <g font-family="system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif" font-size="15" fill="#475569">
+      <text x="50" y="274">10+ years managing enterprise post-sales lifecycles, institutional</text>
+      <text x="50" y="298">client portfolios ($42M+ books), and technical integrations across</text>
+      <text x="50" y="322">SaaS, fintech, and IoT — building deterministic AI workflows.</text>
+    </g>
+
+    <!-- Meta Pills -->
+    <g font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" font-weight="600" fill="#334155">
+      <rect x="50" y="362" width="128" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="114" y="382" text-anchor="middle">New York, NY</text>
+
+      <rect x="190" y="362" width="156" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="268" y="382" text-anchor="middle">10+ Yrs Enterprise</text>
+
+      <rect x="358" y="362" width="174" height="32" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1" />
+      <text x="445" y="382" text-anchor="middle">5,162+ Deployments</text>
+    </g>
+
+    <!-- Right Column: Simulated IDE Window -->
+    <g opacity="0.96">
+      <rect x="636" y="76" width="516" height="356" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" />
+      <path d="M 636 88 Q 636 76 648 76 L 1140 76 Q 1152 76 1152 88 L 1152 112 L 636 112 Z" fill="#f1f5f9" />
+      <line x1="636" y1="112" x2="1152" y2="112" stroke="#cbd5e1" stroke-width="1" />
+      <circle cx="656" cy="94" r="4.5" fill="#ef4444" opacity="0.85" />
+      <circle cx="672" cy="94" r="4.5" fill="#f59e0b" opacity="0.85" />
+      <circle cx="688" cy="94" r="4.5" fill="#10b981" opacity="0.85" />
+      <text x="710" y="98" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11.5" fill="#475569">profile.py — Python 3.12</text>
+
+    <text x="678" y="148" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">01</text>
+    <text x="694" y="148" clip-path="url(#bl-code-clip-1)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5"><tspan fill="#64748b"># profile.py — Matthew Betancourt</tspan></text>
+    <text x="678" y="171" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">02</text>
+    <text x="694" y="171" clip-path="url(#bl-code-clip-2)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5"><tspan fill="#0f172a">profile</tspan><tspan fill="#64748b"> = {</tspan></text>
+    <text x="678" y="194" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">03</text>
+    <text x="694" y="194" clip-path="url(#bl-code-clip-3)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"role"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#047857">"CS &amp; Implementation × AI"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="217" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">04</text>
+    <text x="694" y="217" clip-path="url(#bl-code-clip-4)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"experience"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#047857">"10+ yrs (SaaS, Fintech, IoT)"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="240" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">05</text>
+    <text x="694" y="240" clip-path="url(#bl-code-clip-5)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"enterprise"</tspan><tspan fill="#64748b">: [</tspan></text>
+    <text x="678" y="263" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">06</text>
+    <text x="694" y="263" clip-path="url(#bl-code-clip-6)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">    <tspan fill="#047857">"ButterflyMX: 5,162 impls"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="286" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">07</text>
+    <text x="694" y="286" clip-path="url(#bl-code-clip-7)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">    <tspan fill="#047857">"Refinitiv: $4.8M | Fitch: $42M"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="309" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">08</text>
+    <text x="694" y="309" clip-path="url(#bl-code-clip-8)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#64748b">],</tspan></text>
+    <text x="678" y="332" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">09</text>
+    <text x="694" y="332" clip-path="url(#bl-code-clip-9)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"open_source"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#7c3aed">"pypdftomd (PyPI · 0.902)"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="355" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">10</text>
+    <text x="694" y="355" clip-path="url(#bl-code-clip-10)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"ai_systems"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#047857">"2-tier SOQL · 94% ctx cut"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="378" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">11</text>
+    <text x="694" y="378" clip-path="url(#bl-code-clip-11)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5">  <tspan fill="#0369a1">"status"</tspan><tspan fill="#64748b">: </tspan><tspan fill="#7c3aed">"Open to CS / AI Roles"</tspan><tspan fill="#64748b">,</tspan></text>
+    <text x="678" y="401" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12" fill="#94a3b8">12</text>
+    <text x="694" y="401" clip-path="url(#bl-code-clip-12)" xml:space="preserve" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="12.5"><tspan fill="#64748b">}</tspan></text>
+
+      <!-- Blinking Cursor after closing brace -->
+      <rect class="bl-cursor" x="708" y="389" width="8" height="15" rx="1.5" fill="#0284c7" />
+    </g>
+
+    <!-- Laser Scanner Sweep -->
+    <rect class="bl-scan" x="0" y="0" width="1200" height="36" fill="url(#bl-scan-grad)" />
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="478" rx="18" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+</svg>
