@@ -4,6 +4,8 @@
 
 [LinkedIn](https://www.linkedin.com/in/matthew-betancourt-csm/) · [Email](mailto:me@mattbetancourt.com) · [pypdftomd on PyPI](https://pypi.org/project/pypdftomd/)
 
+![From rollout to renewal. A portrait of Matthew Betancourt beside a diagram showing implementation, applied AI, and open source.](assets/profile-banner.svg?v=1)
+
 10+ years managing enterprise post-sales lifecycles, institutional client portfolios, and technical integrations across SaaS, fintech, and IoT.
 
 At ButterflyMX (March 2025 – May 2026), I worked as an Implementation Project Specialist owning implementation lifecycle health, on-site activation, and CARR-to-Live-ARR billing gates across thousands of customer deployments. Alongside that core role, I volunteered as the team's Credal.ai power user, building Salesforce-backed agent workflows to automate billing audits and account triage. I am seeking Customer Success and Implementation roles where enterprise delivery intersects with applied AI.
